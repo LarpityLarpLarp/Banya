@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Баня на дровах «Жар-Пар» — Костанай | Парная на дровах, бассейн, мангальная зона</title>
+  <meta name="description" content="Баня на дровах «Жар-Пар» в Костанае: жаркая русская парная, тёплый бассейн с фильтрацией и закрытая мангальная зона. Работаем круглосуточно. г. Костанай, ул. Джамбула, 46.">
+  <meta name="theme-color" content="#12100E">
+  <meta property="og:title" content="Баня на дровах «Жар-Пар» — Костанай">
+  <meta property="og:description" content="Жаркая русская парная, тёплый бассейн с фильтрацией и закрытая мангальная зона в Костанае. Круглосуточно. ул. Джамбула, 46.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F59E0B'/%3E%3Cpath d='M16 6c.9 3.4 4.7 5.6 4.7 10a4.7 4.7 0 0 1-9.4 0c0-2 1-3.5 2.1-4.8.4.9.8 1.5 1.4 2C15 9.3 15.4 7.6 16 6Z' fill='%2312100E'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #12100E;
+      --surface: #1C1917;
+      --surface-2: #171411;
+      --border: #292524;
+      --border-strong: #44403C;
+      --accent: #D97706;
+      --accent-bright: #F59E0B;
+      --accent-soft: rgba(245, 158, 11, 0.12);
+      --text: #FAFAF9;
+      --muted: #A8A29E;
+      --muted-2: #8B8580;
+      --radius: 20px;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color-scheme: dark;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    img, svg { display: block; }
+    a { color: inherit; -webkit-tap-highlight-color: transparent; }
+    button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 2px; }
+    ::selection { background: rgba(245, 158, 11, 0.32); color: #FFFFFF; }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+    @media (min-width: 720px) {
+      .container { padding-left: 24px; padding-right: 24px; }
+    }
+    /* Первый экран */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background-color: #17130F;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-bg { position: absolute; inset: 0; z-index: 0; }
+    .hero-bg::before {
+      content: "";
+      position: absolute; inset: 0; z-index: 0;
+      background: radial-gradient(120% 90% at 50% 8%, #3B2B1C 0%, #251C15 46%, #12100E 100%);
+    }
+    .hero-bg img {
+      position: absolute; inset: 0; z-index: 1;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: center 35%;
+      transition: opacity 0.4s ease;
+    }
+    .hero-bg img.is-broken { opacity: 0; }
+    .hero-overlay {
+      position: absolute; inset: 0; z-index: 2; pointer-events: none;
+      background:
+        radial-gradient(70% 45% at 85% 0%, rgba(245, 158, 11, 0.16), transparent 70%),
+        linear-gradient(180deg, rgba(18, 16, 14, 0.5) 0%, rgba(18, 16, 14, 0.66) 40%, rgba(18, 16, 14, 0.92) 78%, #12100E 100%);
+    }
+
+    .hero-inner {
+      position: relative; z-index: 3;
+      display: flex; flex-direction: column;
+      min-height: 88vh;
+      min-height: 88svh;
+      padding-top: calc(12px + env(safe-area-inset-top));
+      padding-bottom: 22px;
+    }
+
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 11px;
+      display: grid; place-items: center;
+      background: linear-gradient(135deg, #F59E0B, #B45309);
+      color: #1C1410;
+      box-shadow: 0 8px 20px rgba(217, 119, 6, 0.35);
+    }
+    .brand-mark svg { width: 19px; height: 19px; }
+    .brand-text { font-weight: 800; font-size: 1rem; letter-spacing: -0.01em; }
+    .topbar-loc {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 11px; border-radius: 999px;
+      border: 1px solid rgba(250, 250, 249, 0.14);
+      background: rgba(18, 16, 14, 0.45);
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+      color: #E7E5E4; font-size: 0.78rem; font-weight: 600; white-space: nowrap;
+    }
+    .topbar-loc svg { width: 13px; height: 13px; color: var(--accent-bright); flex: none; }
+
+    .hero-main { margin-top: auto; padding-top: 44px; max-width: 660px; }
+
+    .hero-badge {
+      display: inline-flex; align-items: center;
+      padding: 7px 12px; border-radius: 14px;
+      border: 1px solid rgba(245, 158, 11, 0.38);
+      background: rgba(18, 16, 14, 0.55);
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+      color: var(--accent-bright);
+      font-size: 0.76rem; font-weight: 600; line-height: 1.35;
+      text-align: left;
+    }
+
+    .hero-title {
+      margin: 16px 0 0;
+      font-size: clamp(2.15rem, 10vw, 3.9rem);
+      font-weight: 800; line-height: 1.04; letter-spacing: -0.035em;
+      text-wrap: balance;
+      text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
+    }
+    .hero-title .accent { color: var(--accent-bright); white-space: nowrap; }
+
+    .hero-sub {
+      margin: 14px 0 0; max-width: 540px;
+      color: #D6D3D1;
+      font-size: clamp(0.98rem, 3.8vw, 1.12rem);
+      line-height: 1.55;
+      text-wrap: pretty;
+    }
+
+    .hero-actions { margin-top: 24px; display: flex; flex-direction: column; gap: 10px; max-width: 400px; }
+    @media (min-width: 600px) {
+      .hero-actions { flex-direction: row; flex-wrap: wrap; max-width: none; }
+    }
+
+    .hero-facts {
+      list-style: none; margin: 28px 0 0; padding: 0;
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+    }
+    .hero-facts li {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+      padding: 11px 6px;
+      border-radius: 14px;
+      border: 1px solid rgba(250, 250, 249, 0.1);
+      background: rgba(18, 16, 14, 0.5);
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+      text-align: center;
+      font-size: 0.78rem; font-weight: 700; line-height: 1.25; color: #F5F5F4;
+      text-wrap: balance;
+    }
+    .hero-facts svg { width: 18px; height: 18px; color: var(--accent-bright); flex: none; }
+    @media (min-width: 700px) {
+      .hero-facts { max-width: 580px; gap: 10px; }
+      .hero-facts li { flex-direction: row; padding: 13px 10px; font-size: 0.86rem; }
+    }
+    /* Кнопки */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 15px 20px;
+      border-radius: 16px;
+      border: 1px solid transparent;
+      font-weight: 700; font-size: 0.98rem; line-height: 1.2;
+      text-decoration: none; text-align: center;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, filter 0.2s ease, color 0.2s ease;
+    }
+    .btn svg { width: 20px; height: 20px; flex: none; }
+    .btn-primary {
+      background: linear-gradient(180deg, #F59E0B 0%, #D97706 100%);
+      color: #1C1410;
+      box-shadow: 0 12px 28px rgba(217, 119, 6, 0.32);
+    }
+    .btn-primary:hover { filter: brightness(1.07); transform: translateY(-1px); box-shadow: 0 16px 34px rgba(217, 119, 6, 0.38); }
+    .btn-primary:active { transform: translateY(0) scale(0.99); }
+    .btn-secondary {
+      background: rgba(18, 16, 14, 0.5);
+      border-color: rgba(250, 250, 249, 0.22);
+      color: var(--text);
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    }
+    .btn-secondary:hover { border-color: rgba(245, 158, 11, 0.65); background: rgba(245, 158, 11, 0.12); transform: translateY(-1px); }
+    .btn-secondary:active { transform: translateY(0) scale(0.99); }
+    .btn-block { width: 100%; }
+
+    /* Секции */
+    main { padding-bottom: 40px; }
+    .section { padding-top: 52px; scroll-margin-top: 12px; }
+    @media (min-width: 720px) {
+      main { padding-bottom: 72px; }
+      .section { padding-top: 84px; }
+    }
+
+    .section-head { margin-bottom: 18px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--accent-bright);
+    }
+    .section-title {
+      margin: 8px 0 0;
+      font-size: clamp(1.5rem, 5.6vw, 2.2rem);
+      font-weight: 800; line-height: 1.14; letter-spacing: -0.025em;
+      text-wrap: balance;
+    }
+    .section-lead { margin: 9px 0 0; max-width: 600px; color: var(--muted); font-size: 0.95rem; }
+
+    /* Карточки с фото — «Что внутри» */
+    .inside-grid { display: grid; gap: 14px; }
+    @media (min-width: 640px) {
+      .inside-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    }
+
+    .photo-card {
+      position: relative;
+      aspect-ratio: 16 / 11;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #201A15;
+      isolation: isolate;
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    @media (hover: hover) {
+      .photo-card:hover { border-color: rgba(245, 158, 11, 0.45); transform: translateY(-3px); box-shadow: var(--shadow); }
+      .photo-card:hover .photo-img { transform: scale(1.05); }
+    }
+
+    .photo-fallback {
+      position: absolute; inset: 0; z-index: 0;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+      padding: 16px; text-align: center;
+      background: linear-gradient(160deg, #2B2119 0%, #1B1612 55%, #14110E 100%);
+      color: var(--muted);
+      font-size: 0.76rem; font-weight: 600; letter-spacing: 0.04em;
+    }
+    .photo-fallback svg { width: 30px; height: 30px; color: var(--accent-bright); opacity: 0.9; }
+
+    .photo-img {
+      position: absolute; inset: 0; z-index: 1;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.2, 0.6, 0.2, 1), opacity 0.3s ease;
+    }
+    .photo-img.is-broken { opacity: 0; visibility: hidden; }
+
+    .photo-shade {
+      position: absolute; inset: 0; z-index: 2; pointer-events: none;
+      background: linear-gradient(180deg, rgba(18, 16, 14, 0) 38%, rgba(18, 16, 14, 0.55) 66%, rgba(18, 16, 14, 0.93) 100%);
+    }
+    .photo-title {
+      position: absolute; left: 0; right: 0; bottom: 0; z-index: 3;
+      margin: 0; padding: 14px 16px;
+      font-size: clamp(1.04rem, 4.2vw, 1.3rem);
+      font-weight: 700; line-height: 1.2; letter-spacing: -0.015em;
+      color: var(--text);
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+    }
+    @media (min-width: 640px) {
+      .photo-title { padding: 18px 20px; }
+    }
+    /* Тарифы */
+    .tariff-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    @media (min-width: 640px) {
+      .tariff-grid { gap: 16px; }
+    }
+    .tariff-card {
+      display: flex; flex-direction: column; gap: 8px;
+      padding: 14px 14px 15px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    @media (hover: hover) {
+      .tariff-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    }
+    .tariff-card--hot {
+      border-color: rgba(245, 158, 11, 0.42);
+      background: linear-gradient(180deg, rgba(217, 119, 6, 0.13), rgba(217, 119, 6, 0.02) 55%), var(--surface);
+    }
+    .tariff-name { margin: 0; font-size: 0.98rem; font-weight: 800; letter-spacing: -0.01em; line-height: 1.2; }
+    .tariff-days { display: inline-block; margin-top: 2px; font-size: 0.76rem; font-weight: 700; color: var(--accent-bright); }
+    .tariff-price {
+      margin-top: 4px;
+      display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 5px;
+      font-size: clamp(1.35rem, 6.6vw, 2rem);
+      font-weight: 800; line-height: 1.05; letter-spacing: -0.02em;
+      color: var(--accent-bright);
+    }
+    .tariff-unit { font-size: 0.78rem; font-weight: 600; letter-spacing: 0; color: var(--muted); white-space: nowrap; }
+    @media (min-width: 640px) {
+      .tariff-card { padding: 22px 22px 24px; gap: 10px; }
+      .tariff-name { font-size: 1.18rem; }
+      .tariff-days { font-size: 0.82rem; }
+      .tariff-unit { font-size: 0.95rem; }
+    }
+
+    .conditions {
+      list-style: none; margin: 14px 0 0; padding: 0;
+      display: grid; gap: 8px;
+    }
+    @media (min-width: 640px) {
+      .conditions { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    }
+    .conditions li {
+      display: flex; align-items: flex-start; gap: 9px;
+      padding: 11px 12px;
+      border-radius: 13px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.86rem; line-height: 1.4; color: #DDD9D5;
+    }
+    .conditions svg { width: 16px; height: 16px; flex: none; margin-top: 2px; color: var(--accent-bright); }
+
+    .extras-title {
+      margin: 24px 0 10px;
+      font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--muted);
+    }
+    .extras-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    @media (min-width: 720px) {
+      .extras-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    }
+    .extra-chip {
+      display: flex; flex-direction: column; gap: 3px;
+      padding: 11px 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    @media (hover: hover) {
+      .extra-chip:hover { border-color: rgba(245, 158, 11, 0.4); transform: translateY(-1px); }
+    }
+    .extra-name { font-size: 0.85rem; font-weight: 600; line-height: 1.3; color: #E7E5E4; }
+    .extra-price { font-size: 0.82rem; font-weight: 700; color: var(--accent-bright); }
+    /* Калькулятор */
+    .calc-card {
+      max-width: 760px;
+      display: grid; gap: 22px;
+      padding: 18px 16px 20px;
+      border-radius: 22px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+    @media (min-width: 720px) {
+      .calc-card { padding: 30px 28px; gap: 28px; }
+    }
+
+    .calc-group { display: grid; gap: 10px; }
+    .label-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+    .field-label {
+      font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--muted);
+    }
+    .label-note { font-size: 0.78rem; color: var(--muted-2); white-space: nowrap; }
+
+    .toggle {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4px;
+      padding: 4px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+    }
+    .toggle-btn {
+      display: flex; flex-direction: column; align-items: center; gap: 1px;
+      padding: 10px 8px;
+      border: 0; border-radius: 12px;
+      background: transparent;
+      color: var(--muted);
+      touch-action: manipulation;
+      transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.12s ease;
+    }
+    .toggle-btn:hover { color: var(--text); }
+    .toggle-btn:active { transform: scale(0.98); }
+    .toggle-btn[aria-pressed="true"] {
+      background: linear-gradient(180deg, #F59E0B, #D97706);
+      color: #1C1410;
+      box-shadow: 0 8px 20px rgba(217, 119, 6, 0.28);
+    }
+    .toggle-title { font-size: 0.95rem; font-weight: 700; }
+    .toggle-sub { font-size: 0.74rem; font-weight: 600; opacity: 0.8; white-space: nowrap; }
+
+    .pills { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+    .pill {
+      height: 52px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-weight: 700; font-size: 1rem;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      touch-action: manipulation;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.12s ease;
+    }
+    .pill:hover { border-color: var(--border-strong); }
+    .pill:active { transform: scale(0.96); }
+    .pill[aria-pressed="true"] {
+      background: linear-gradient(180deg, #F59E0B, #D97706);
+      border-color: transparent;
+      color: #1C1410;
+      box-shadow: 0 8px 20px rgba(217, 119, 6, 0.26);
+    }
+    @media (max-width: 360px) {
+      .pill { font-size: 0.92rem; height: 48px; border-radius: 14px; }
+    }
+
+    .gift-note {
+      display: flex; align-items: center; gap: 8px;
+      margin: 0;
+      padding: 9px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      background: var(--accent-soft);
+      color: #FBBF24;
+      font-size: 0.84rem; font-weight: 700; line-height: 1.3;
+    }
+    .gift-note svg { width: 17px; height: 17px; flex: none; }
+    .gift-note[hidden] { display: none; }
+
+    .counter-row {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px;
+      padding: 12px 14px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+    }
+    .counter { display: flex; align-items: center; gap: 10px; }
+    .counter-btn {
+      width: 48px; height: 48px;
+      display: grid; place-items: center;
+      border-radius: 14px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 1.4rem; font-weight: 700; line-height: 1;
+      touch-action: manipulation;
+      transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease, transform 0.12s ease;
+    }
+    .counter-btn:hover { border-color: var(--accent-bright); color: var(--accent-bright); }
+    .counter-btn:active { transform: scale(0.94); }
+    .counter-btn:disabled { opacity: 0.35; cursor: default; }
+    .counter-btn:disabled:hover { border-color: var(--border-strong); color: var(--text); }
+    .counter-value {
+      min-width: 48px; text-align: center;
+      font-size: 1.35rem; font-weight: 800; letter-spacing: -0.01em;
+      font-variant-numeric: tabular-nums;
+    }
+    .counter-info {
+      flex: 1 1 130px;
+      text-align: right;
+      font-size: 0.82rem; line-height: 1.35; color: var(--muted);
+    }
+    .counter-info.is-extra { color: #FBBF24; font-weight: 700; }
+    .when-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 330px) {
+      .when-grid { grid-template-columns: 1fr; }
+    }
+    .input-field { display: grid; gap: 6px; min-width: 0; }
+    .input-label { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+    .input {
+      width: 100%;
+      min-width: 0;
+      min-height: 48px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 0.95rem;
+      color-scheme: dark;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .input:hover { border-color: var(--border-strong); }
+    .input:focus { outline: none; border-color: var(--accent-bright); box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.18); }
+
+    .total-panel {
+      display: flex; flex-direction: column; gap: 14px;
+      padding: 16px;
+      border-radius: 18px;
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      background: linear-gradient(135deg, rgba(217, 119, 6, 0.17), rgba(217, 119, 6, 0.04) 70%);
+    }
+    @media (min-width: 600px) {
+      .total-panel { flex-direction: row; align-items: flex-end; justify-content: space-between; gap: 20px; padding: 20px 22px; }
+      .total-sum { justify-items: end; text-align: right; }
+    }
+    .total-meta { display: grid; gap: 5px; }
+    .total-line { font-size: 0.84rem; line-height: 1.4; color: var(--muted); }
+    .total-line.is-strong { color: #E7E5E4; }
+    .total-line.is-bonus { color: #FBBF24; font-weight: 600; }
+    .total-line[hidden] { display: none; }
+    .total-sum { display: grid; gap: 6px; justify-items: start; }
+    .total-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .total-value {
+      font-size: clamp(2rem, 9vw, 2.6rem);
+      font-weight: 800; line-height: 1; letter-spacing: -0.02em;
+      color: var(--accent-bright);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .calc-submit { display: grid; gap: 10px; }
+    .calc-note { margin: 0; font-size: 0.83rem; line-height: 1.5; color: var(--muted-2); }
+    /* Контакты */
+    .contact-card {
+      display: grid; gap: 18px;
+      padding: 18px 16px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    @media (min-width: 800px) {
+      .contact-card { grid-template-columns: 1.2fr 1fr; align-items: center; gap: 28px; padding: 26px; }
+    }
+    .contact-list { display: grid; gap: 14px; }
+    .contact-item { display: flex; align-items: flex-start; gap: 12px; }
+    .contact-icon {
+      width: 40px; height: 40px; flex: none;
+      display: grid; place-items: center;
+      border-radius: 12px;
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      background: var(--accent-soft);
+      color: var(--accent-bright);
+    }
+    .contact-icon svg { width: 19px; height: 19px; }
+    .contact-label {
+      margin: 0 0 1px;
+      font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--muted-2);
+    }
+    .contact-value { margin: 0; font-size: 0.98rem; font-weight: 600; line-height: 1.4; }
+    .contact-hint { margin: 2px 0 0; font-size: 0.8rem; color: var(--muted-2); }
+    .contact-link { text-decoration: none; transition: color 0.15s ease; }
+    .contact-link:hover { color: var(--accent-bright); }
+    .contact-actions { display: grid; gap: 9px; }
+
+    /* Футер */
+    .footer { border-top: 1px solid var(--border); padding: 26px 0 30px; }
+    .footer-inner { display: grid; justify-items: center; gap: 9px; text-align: center; }
+    .demo-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.78rem; font-weight: 600;
+    }
+    .demo-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-bright); }
+    .footer-text { margin: 0; font-size: 0.8rem; color: var(--muted-2); }
+
+    /* Фиксированная панель на мобильных */
+    .mobile-bar { display: none; }
+    @media (max-width: 767px) {
+      body { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+      .mobile-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+        display: block;
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+        background: rgba(18, 16, 14, 0.88);
+        -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+        border-top: 1px solid var(--border);
+      }
+      .mobile-bar .btn { width: 100%; padding: 15px 14px; font-size: 0.95rem; }
+    }
+    @media (max-width: 360px) {
+      .mobile-bar .btn { font-size: 0.86rem; padding: 14px 10px; gap: 8px; }
+      .mobile-bar .btn svg { width: 18px; height: 18px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1583416750470-965b2707b355?auto=format&fit=crop&w=900&q=80" alt="" fetchpriority="high" decoding="async" onerror="this.classList.add('is-broken')">
+  </div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <div class="hero-inner container">
+    <div class="topbar">
+      <a class="brand" href="#top" aria-label="Жар-Пар — в начало страницы">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 4.2c.7 3 4.3 5.1 4.3 9a4.3 4.3 0 0 1-8.6 0c0-1.9.9-3.4 2-4.6.4.8.8 1.4 1.3 1.8.1-2.5.5-4.4 1-6.2Z"/></svg>
+        </span>
+        <span class="brand-text">Жар-Пар</span>
+      </a>
+      <div class="topbar-loc">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11.2A7 7 0 0 0 5 9.8C5 15.4 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.6"/></svg>
+        <span>Костанай</span>
+      </div>
+    </div>
+
+    <div class="hero-main">
+      <span class="hero-badge">Работаем круглосуточно • Парная на берёзовых дровах</span>
+      <h1 class="hero-title">Баня на дровах <span class="accent">Жар-Пар</span></h1>
+      <p class="hero-sub">Жаркая русская парная, тёплый бассейн с фильтрацией и закрытая мангальная зона в Костанае</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/77770000000" target="_blank" rel="noopener" data-wa-greeting="Здравствуйте! Хочу забронировать баню «Жар-Пар».">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          <span>Забронировать в WhatsApp</span>
+        </a>
+        <a class="btn btn-secondary" href="#calculator">Посчитать стоимость</a>
+      </div>
+    </div>
+
+    <ul class="hero-facts">
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span>До 12 гостей</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8c1.5-1.2 3-1.2 4.5 0s3 1.2 4.5 0 3-1.2 4.5 0 3 1.2 4.5 0"/><path d="M3 13c1.5-1.2 3-1.2 4.5 0s3 1.2 4.5 0 3-1.2 4.5 0 3 1.2 4.5 0"/><path d="M3 18c1.5-1.2 3-1.2 4.5 0s3 1.2 4.5 0 3-1.2 4.5 0 3 1.2 4.5 0"/></svg>
+        <span>Бассейн 28°C</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c.7 2.7 3.8 4.6 3.8 8.1a3.8 3.8 0 0 1-7.6 0c0-1.7.8-3 1.8-4.1.3.7.7 1.2 1.1 1.6.1-2.2.5-4 .9-5.6Z"/><path d="M5 20.5h14"/></svg>
+        <span>Мангал включён</span>
+      </li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="section" id="inside">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Что внутри</span>
+        <h2 class="section-title">Четыре причины приехать</h2>
+        <p class="section-lead">Парная на дровах, тёплый бассейн, уютная комната отдыха и мангал во дворе — всё на одной территории.</p>
+      </div>
+
+      <div class="inside-grid">
+        <article class="photo-card">
+          <div class="photo-fallback" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c.7 2.7 3.8 4.6 3.8 8.1a3.8 3.8 0 0 1-7.6 0c0-1.7.8-3 1.8-4.1.3.7.7 1.2 1.1 1.6.1-2.2.5-4 .9-5.6Z"/><path d="M12 13.2c.9 1 1.5 1.7 1.5 2.7a1.5 1.5 0 0 1-3 0c0-1 .6-1.7 1.5-2.7Z"/></svg>
+            <span>Парная на берёзовых дровах</span>
+          </div>
+          <img class="photo-img" src="https://images.unsplash.com/photo-1584622781564-1d987f7333c1?auto=format&fit=crop&w=900&q=80" alt="Парная на берёзовых дровах" loading="lazy" decoding="async" onerror="this.classList.add('is-broken')">
+          <div class="photo-shade" aria-hidden="true"></div>
+          <h3 class="photo-title">Парная на берёзовых дровах</h3>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-fallback" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8c1.5-1.2 3-1.2 4.5 0s3 1.2 4.5 0 3-1.2 4.5 0 3 1.2 4.5 0"/><path d="M3 12.5c1.5-1.2 3-1.2 4.5 0s3 1.2 4.5 0 3-1.2 4.5 0 3 1.2 4.5 0"/><path d="M3 17c1.5-1.2 3-1.2 4.5 0s3 1.2 4.5 0 3-1.2 4.5 0 3 1.2 4.5 0"/></svg>
+            <span>Тёплый бассейн с подсветкой</span>
+          </div>
+          <img class="photo-img" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80" alt="Тёплый бассейн с подсветкой" loading="lazy" decoding="async" onerror="this.classList.add('is-broken')">
+          <div class="photo-shade" aria-hidden="true"></div>
+          <h3 class="photo-title">Тёплый бассейн с подсветкой</h3>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-fallback" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5h12v5.5a4.5 4.5 0 0 1-4.5 4.5H9a4.5 4.5 0 0 1-4.5-4.5v-5.5Z"/><path d="M16.5 11.5h2.2a2.6 2.6 0 0 1 0 5.2h-2.2"/><path d="M8.5 7.5c.9-.8.9-1.6 0-2.5M12.5 7.5c.9-.8.9-1.6 0-2.5"/></svg>
+            <span>Комната отдыха с самоваром</span>
+          </div>
+          <img class="photo-img" src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=900&q=80" alt="Комната отдыха с самоваром" loading="lazy" decoding="async" onerror="this.classList.add('is-broken')">
+          <div class="photo-shade" aria-hidden="true"></div>
+          <h3 class="photo-title">Комната отдыха с самоваром</h3>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-fallback" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10h15l-1.6 5.1a2 2 0 0 1-1.9 1.4H8a2 2 0 0 1-1.9-1.4L4.5 10Z"/><path d="M8 16.5 6.8 20.5M16 16.5l1.2 4"/><path d="M8 10V6M12 10V4.5M16 10V6"/></svg>
+            <span>Закрытый мангал во дворе</span>
+          </div>
+          <img class="photo-img" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80" alt="Закрытый мангал во дворе" loading="lazy" decoding="async" onerror="this.classList.add('is-broken')">
+          <div class="photo-shade" aria-hidden="true"></div>
+          <h3 class="photo-title">Закрытый мангал во дворе</h3>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="prices">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Тарифы и условия</span>
+        <h2 class="section-title">Прозрачная цена за час</h2>
+        <p class="section-lead">Без скрытых доплат: платите за время и гостей сверх компании из шести человек.</p>
+      </div>
+
+      <div class="tariff-grid">
+        <article class="tariff-card">
+          <div>
+            <h3 class="tariff-name">Будни</h3>
+            <span class="tariff-days">Пн–Чт</span>
+          </div>
+          <div class="tariff-price"><span>6 000</span><span class="tariff-unit">тг/час</span></div>
+        </article>
+        <article class="tariff-card tariff-card--hot">
+          <div>
+            <h3 class="tariff-name">Выходные</h3>
+            <span class="tariff-days">Пт–Вс</span>
+          </div>
+          <div class="tariff-price"><span>8 000</span><span class="tariff-unit">тг/час</span></div>
+        </article>
+      </div>
+
+      <ul class="conditions">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg>
+          Цена за компанию до 6 гостей
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg>
+          За каждого следующего гостя — +1 000 тг/час
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg>
+          Минимальная бронь — 2 часа
+        </li>
+      </ul>
+
+      <div class="extras-title">Допы и приятности</div>
+      <div class="extras-grid">
+        <div class="extra-chip">
+          <span class="extra-name">Берёзовый веник</span>
+          <span class="extra-price">2 000 тг</span>
+        </div>
+        <div class="extra-chip">
+          <span class="extra-name">Дубовый веник</span>
+          <span class="extra-price">2 500 тг</span>
+        </div>
+        <div class="extra-chip">
+          <span class="extra-name">Полотенце и простыня</span>
+          <span class="extra-price">500 тг</span>
+        </div>
+        <div class="extra-chip">
+          <span class="extra-name">Травяной чай из самовара</span>
+          <span class="extra-price">бесплатно</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="calculator">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Калькулятор</span>
+        <h2 class="section-title">Рассчитайте бронь за минуту</h2>
+        <p class="section-lead">Выберите тариф, время и количество гостей — сумма посчитается сама, а заявка уйдёт в WhatsApp уже с деталями.</p>
+      </div>
+
+      <div class="calc-card">
+        <div class="calc-group">
+          <div class="field-label" id="tariffLabel">Тариф</div>
+          <div class="toggle" role="group" aria-labelledby="tariffLabel">
+            <button type="button" class="toggle-btn" data-tariff="weekday" aria-pressed="true">
+              <span class="toggle-title">Будни</span>
+              <span class="toggle-sub">Пн–Чт · 6 000 тг/час</span>
+            </button>
+            <button type="button" class="toggle-btn" data-tariff="weekend" aria-pressed="false">
+              <span class="toggle-title">Выходные</span>
+              <span class="toggle-sub">Пт–Вс · 8 000 тг/час</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="calc-group">
+          <div class="label-row">
+            <div class="field-label" id="hoursLabel">Длительность</div>
+            <span class="label-note">от 2 часов</span>
+          </div>
+          <div class="pills" role="group" aria-labelledby="hoursLabel">
+            <button type="button" class="pill" data-hours="2" aria-pressed="false">2 ч</button>
+            <button type="button" class="pill" data-hours="3" aria-pressed="true">3 ч</button>
+            <button type="button" class="pill" data-hours="4" aria-pressed="false">4 ч</button>
+            <button type="button" class="pill" data-hours="5" aria-pressed="false">5 ч</button>
+            <button type="button" class="pill" data-hours="6" aria-pressed="false">6 ч</button>
+          </div>
+          <p class="gift-note" id="giftNote" hidden>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l1.7 4.6L18 9.3l-4.3 1.7L12 15.6l-1.7-4.6L6 9.3l4.3-1.7L12 3Z"/><path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8L19 14Z"/></svg>
+            <span>Бесплатный веник в подарок</span>
+          </p>
+        </div>
+
+        <div class="calc-group">
+          <div class="label-row">
+            <div class="field-label" id="guestsLabel">Гости</div>
+            <span class="label-note">до 12 человек</span>
+          </div>
+          <div class="counter-row" role="group" aria-labelledby="guestsLabel">
+            <div class="counter">
+              <button type="button" class="counter-btn" id="guestsMinus" aria-label="Уменьшить количество гостей">−</button>
+              <span class="counter-value" id="guestsValue" aria-live="polite">6</span>
+              <button type="button" class="counter-btn" id="guestsPlus" aria-label="Увеличить количество гостей">+</button>
+            </div>
+            <span class="counter-info" id="guestsHint">До 6 гостей — включено в тариф</span>
+          </div>
+        </div>
+
+        <div class="calc-group">
+          <div class="label-row">
+            <div class="field-label">Дата и время</div>
+            <span class="label-note">необязательно</span>
+          </div>
+          <div class="when-grid">
+            <label class="input-field">
+              <span class="input-label">Дата</span>
+              <input class="input" type="date" id="bookDate">
+            </label>
+            <label class="input-field">
+              <span class="input-label">Время</span>
+              <input class="input" type="time" id="bookTime">
+            </label>
+          </div>
+        </div>
+
+        <div class="total-panel">
+          <div class="total-meta">
+            <span class="total-line is-strong" id="lineBase">3 часа × 6 000 тг/час</span>
+            <span class="total-line" id="lineGuests" hidden>Гости сверх 6: 0 × 1 000 тг × 3 часа</span>
+            <span class="total-line is-bonus" id="lineBonus" hidden>Берёзовый веник в подарок — 0 тг</span>
+          </div>
+          <div class="total-sum">
+            <span class="total-label">Итого</span>
+            <span class="total-value" id="totalValue" aria-live="polite">18 000 тг</span>
+          </div>
+        </div>
+
+        <div class="calc-submit">
+          <a class="btn btn-primary btn-block" id="waSubmit" href="https://wa.me/77770000000" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            <span>Отправить заявку в WhatsApp</span>
+          </a>
+          <p class="calc-note">Откроется WhatsApp с готовым сообщением — останется нажать «Отправить». Минимальная бронь — 2 часа.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="contacts">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Контакты</span>
+        <h2 class="section-title">Ждём вас в «Жар-Паре»</h2>
+        <p class="section-lead">Работаем круглосуточно, без выходных. Бронь — по телефону или в WhatsApp.</p>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-list">
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11.2A7 7 0 0 0 5 9.8C5 15.4 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.6"/></svg>
+            </span>
+            <div>
+              <p class="contact-label">Адрес</p>
+              <p class="contact-value">г. Костанай, ул. Джамбула, 46</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            </span>
+            <div>
+              <p class="contact-label">Телефон</p>
+              <p class="contact-value"><a class="contact-link" href="tel:+77770000000">+7 (777) 000-00-00</a></p>
+              <p class="contact-hint">Звонки и WhatsApp — круглосуточно</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>
+            </span>
+            <div>
+              <p class="contact-label">Режим работы</p>
+              <p class="contact-value">Ежедневно, круглосуточно</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-block" href="https://wa.me/77770000000" target="_blank" rel="noopener" data-wa-greeting="Здравствуйте! Хочу забронировать баню «Жар-Пар».">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            <span>Написать в WhatsApp</span>
+          </a>
+          <a class="btn btn-secondary btn-block" href="https://2gis.kz/kostanay/search/%D0%94%D0%B6%D0%B0%D0%BC%D0%B1%D1%83%D0%BB%D0%B0%2046" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            <span>Открыть в 2ГИС</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-inner">
+    <span class="demo-badge">Демо-версия сайта</span>
+    <p class="footer-text">Баня на дровах «Жар-Пар» · г. Костанай, ул. Джамбула, 46 · Круглосуточно</p>
+  </div>
+</footer>
+
+<!-- Фиксированная нижняя панель на мобильных экранах -->
+<div class="mobile-bar">
+  <a class="btn btn-primary" href="#calculator">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+    <span>Рассчитать и забронировать в WhatsApp</span>
+  </a>
+</div>
+
+
+<script>
+  (function () {
+    'use strict';
+
+    // Замените на реальный номер WhatsApp (только цифры, без «+» и пробелов)
+    const WHATSAPP_PHONE = '77770000000';
+
+    const TARIFFS = {
+      weekday: { title: 'Будни (Пн–Чт)', price: 6000 },
+      weekend: { title: 'Выходные (Пт–Вс)', price: 8000 }
+    };
+
+    const GUESTS_INCLUDED = 6;
+    const GUEST_EXTRA_RATE = 1000;
+    const GUESTS_MIN = 1;
+    const GUESTS_MAX = 12;
+    const GIFT_MIN_HOURS = 4;
+
+    const state = { tariff: 'weekday', hours: 3, guests: 6 };
+
+    const els = {
+      tariffButtons: Array.from(document.querySelectorAll('[data-tariff]')),
+      hourButtons: Array.from(document.querySelectorAll('[data-hours]')),
+      giftNote: document.getElementById('giftNote'),
+      guestsMinus: document.getElementById('guestsMinus'),
+      guestsPlus: document.getElementById('guestsPlus'),
+      guestsValue: document.getElementById('guestsValue'),
+      guestsHint: document.getElementById('guestsHint'),
+      dateInput: document.getElementById('bookDate'),
+      timeInput: document.getElementById('bookTime'),
+      lineBase: document.getElementById('lineBase'),
+      lineGuests: document.getElementById('lineGuests'),
+      lineBonus: document.getElementById('lineBonus'),
+      totalValue: document.getElementById('totalValue'),
+      waSubmit: document.getElementById('waSubmit')
+    };
+
+    function formatTenge(value) {
+      return Math.round(value).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+    }
+
+    function hoursLabel(hours) {
+      const mod10 = hours % 10;
+      const mod100 = hours % 100;
+      if (mod10 === 1 && mod100 !== 11) return hours + ' час';
+      if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return hours + ' часа';
+      return hours + ' часов';
+    }
+
+    function formatDate(iso) {
+      const parts = iso.split('-');
+      if (parts.length !== 3) return iso;
+      return parts[2] + '.' + parts[1] + '.' + parts[0];
+    }
+
+    function calculate() {
+      const tariff = TARIFFS[state.tariff];
+      const base = tariff.price * state.hours;
+      const extraGuests = Math.max(0, state.guests - GUESTS_INCLUDED);
+      const guestFeePerHour = extraGuests * GUEST_EXTRA_RATE;
+      const guestFee = guestFeePerHour * state.hours;
+      return {
+        tariff: tariff,
+        base: base,
+        extraGuests: extraGuests,
+        guestFeePerHour: guestFeePerHour,
+        guestFee: guestFee,
+        hasGift: state.hours >= GIFT_MIN_HOURS,
+        total: base + guestFee
+      };
+    }
+
+    function buildMessage(calc) {
+      const lines = [
+        'Здравствуйте! Хочу забронировать баню «Жар-Пар».',
+        'Тариф: ' + calc.tariff.title + ' — ' + formatTenge(calc.tariff.price) + ' тг/час',
+        'Длительность: ' + hoursLabel(state.hours),
+        'Гостей: ' + state.guests + (calc.extraGuests > 0
+          ? ' (сверх 6 — доплата +' + formatTenge(calc.guestFeePerHour) + ' тг/час)'
+          : '')
+      ];
+
+      const date = formatDate(els.dateInput.value);
+      const time = els.timeInput.value;
+
+      if (date) lines.push('Дата: ' + date);
+      if (time) lines.push('Время: ' + time);
+      if (!date && !time) {
+        lines.push('Дата и время: уточним в переписке');
+      } else {
+        if (!date) lines.push('Дата: уточним');
+        if (!time) lines.push('Время: уточним');
+      }
+
+      if (calc.hasGift) lines.push('Бонус: бесплатный веник в подарок');
+      lines.push('Итого: ' + formatTenge(calc.total) + ' тг');
+      lines.push('Подскажите, пожалуйста, свободно ли это время?');
+
+      return lines.join('\n');
+    }
+    function update() {
+      els.tariffButtons.forEach((btn) => {
+        btn.setAttribute('aria-pressed', String(btn.dataset.tariff === state.tariff));
+      });
+      els.hourButtons.forEach((btn) => {
+        btn.setAttribute('aria-pressed', String(Number(btn.dataset.hours) === state.hours));
+      });
+
+      const calc = calculate();
+
+      els.guestsValue.textContent = String(state.guests);
+      els.guestsMinus.disabled = state.guests <= GUESTS_MIN;
+      els.guestsPlus.disabled = state.guests >= GUESTS_MAX;
+      els.guestsHint.textContent = calc.extraGuests > 0
+        ? 'Сверх 6: +' + formatTenge(calc.guestFeePerHour) + ' тг/час'
+        : 'До 6 гостей — включено в тариф';
+      els.guestsHint.classList.toggle('is-extra', calc.extraGuests > 0);
+
+      els.giftNote.hidden = !calc.hasGift;
+
+      els.lineBase.textContent = hoursLabel(state.hours) + ' × ' + formatTenge(calc.tariff.price) + ' тг/час';
+      els.lineGuests.hidden = calc.extraGuests === 0;
+      els.lineGuests.textContent = 'Гости сверх 6: ' + calc.extraGuests + ' × ' + formatTenge(GUEST_EXTRA_RATE) + ' тг × ' + hoursLabel(state.hours);
+      els.lineBonus.hidden = !calc.hasGift;
+
+      els.totalValue.textContent = formatTenge(calc.total) + ' тг';
+      els.waSubmit.href = 'https://wa.me/' + WHATSAPP_PHONE + '?text=' + encodeURIComponent(buildMessage(calc));
+    }
+
+    els.tariffButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.tariff = btn.dataset.tariff;
+        update();
+      });
+    });
+
+    els.hourButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.hours = Number(btn.dataset.hours);
+        update();
+      });
+    });
+
+    els.guestsMinus.addEventListener('click', () => {
+      if (state.guests > GUESTS_MIN) {
+        state.guests -= 1;
+        update();
+      }
+    });
+
+    els.guestsPlus.addEventListener('click', () => {
+      if (state.guests < GUESTS_MAX) {
+        state.guests += 1;
+        update();
+      }
+    });
+
+    els.dateInput.addEventListener('input', update);
+    els.timeInput.addEventListener('input', update);
+    els.waSubmit.addEventListener('click', update);
+
+    // Не даём выбрать прошедшую дату
+    const today = new Date();
+    const month = String(today.getMonth() + 1).padStart(2, '0');
+    const day = String(today.getDate()).padStart(2, '0');
+    els.dateInput.min = today.getFullYear() + '-' + month + '-' + day;
+
+    // Ссылки WhatsApp с приветственным сообщением (hero и контакты)
+    document.querySelectorAll('[data-wa-greeting]').forEach((link) => {
+      link.href = 'https://wa.me/' + WHATSAPP_PHONE + '?text=' + encodeURIComponent(link.getAttribute('data-wa-greeting'));
+    });
+
+    update();
+  })();
+</script>
+</body>
+</html>
